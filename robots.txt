@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zubenkom077-rgb.github.io/tender-seo-site/sitemap.xml
